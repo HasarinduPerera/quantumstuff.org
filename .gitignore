@@ -19,7 +19,6 @@ Desktop.ini
 # IDE and Editor files
 .vscode/
 .idea/
-.claude/
 *.sublime-project
 *.sublime-workspace
 .project
@@ -74,7 +73,5 @@ dump/
 # Progress files
 
 
-# Internal docs (not for public repo)
-claude-docs/
 
 
